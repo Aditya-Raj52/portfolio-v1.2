@@ -889,8 +889,8 @@
                     <a class="btn ghost" href="#contact">Get in touch</a>
                 </div>
                 <ul class="links" aria-label="Quick links">
-                    <li><a href="#" aria-label="GitHub profile">GitHub</a> <small>[DRAFT: add URL]</small></li>
-                    <li><a href="#" aria-label="LinkedIn profile">LinkedIn</a> <small>[DRAFT: add URL]</small></li>
+                    <li><a href="#" aria-label="GitHub profile">GitHub</a> <small></small>https://github.com/Aditya-Raj52</li>
+                    <li><a href="#" aria-label="LinkedIn profile">LinkedIn</a> <small>https://www.linkedin.com/in/rajaditya9205/</small></li>
                     <li><a href="mailto:rajaditya9205@gmail.com">rajaditya9205@gmail.com</a></li>
                 </ul>
                 <div class="demo" aria-label="Example of the policy assistant behaviour">
@@ -1025,28 +1025,28 @@
                 prob: "Policy PDFs are long and dense, and a confident wrong answer about coverage is costly.",
                 sol: "I built the full pipeline: page-level PDF parsing with PyMuPDF, chunking with page metadata, ChromaDB embeddings, top-k retrieval and a prompt-engineered LLM call, exposed through FastAPI ingestion and query endpoints. A retrieval-distance threshold makes it answer “not found” when the policy is silent.",
                 out: ["22 of 27 hand-labelled questions answered fully correctly", "6 of 7 unanswerable questions correctly refused", "Known failures documented: multi-page reasoning and table extraction"],
-                links: ["Live demo", "GitHub"]
+                links: ["https://insurance-rag-23bce10528.streamlit.app/", "https://github.com/Aditya-Raj52/insurance-rag"]
             },
             {
                 t: "LeaveDesk: HR leave management", r: "Full-stack developer", s: "A leave platform for employees, managers and HR, with an AI assistant that cites handbook clauses.", m: "Double-booked leave blocked at the database level", tags: ["React 19", "TypeScript", "FastAPI", "PostgreSQL", "JWT", "Docker"],
                 prob: "Leave systems break when two requests overlap or balances drift out of sync.",
                 sol: "A React and FastAPI app on PostgreSQL with JWT authentication and role-based access. A GiST exclusion constraint rejects overlapping leave (HTTP 409), and transactions with row locking (SELECT … FOR UPDATE) keep balances consistent, with an audit log written in the same transaction. A RAG assistant answers with clause-level citations.",
                 out: ["Overlapping leave returns HTTP 409, enforced by the database", "13-test pytest suite covering overlap, atomic balances, RBAC and RAG", "Containerised with Docker Compose; front end deployed on Vercel"],
-                links: ["Live demo", "GitHub"]
+                links: ["https://leave-desk-brown.vercel.app/", "https://github.com/Aditya-Raj52/LeaveDesk"]
             },
             {
                 t: "ReserveNest: booking and scheduling", r: "Full-stack developer", s: "A booking web app where conflicting reservations cannot be created.", m: "Conflicts prevented by database constraints", tags: ["JavaScript", "Supabase", "PostgreSQL", "SQL", "HTML5", "CSS3"],
                 prob: "Booking apps that check conflicts only in the front end allow double bookings.",
                 sol: "I designed the PostgreSQL schema on Supabase with database-level constraints, then added authentication and role-based access control and tested across user roles.",
                 out: ["Conflicting bookings rejected at the database level", "Role-based access tested across user roles", "[DRAFT: add usage or performance metric if available]"],
-                links: ["Project link"]
+                links: ["https://aditya-raj52.github.io/reserve-nest/"]
             },
             {
                 t: "Chemical Equipment Parameter Visualizer", r: "Backend and data developer", s: "Django REST APIs and a Pandas layer that validate and chart equipment data for web and desktop clients.", m: "One API serving React and PyQt5 clients", tags: ["Python", "Django REST", "Pandas", "Matplotlib", "SQLite", "React", "PyQt5"],
                 prob: "Equipment data needs validating and charting consistently across more than one client.",
                 sol: "I built Django REST APIs and a Pandas layer to validate and chart the data, served to React and PyQt5 clients, with SQLite integrity-check scripts and end-to-end API tests.",
                 out: ["Shared API for a web client and a desktop client", "SQLite integrity-check scripts", "End-to-end API tests", "[DRAFT: add dataset size or accuracy metric]"],
-                links: ["Project link"]
+                links: ["https://github.com/Aditya-Raj52/chemical-equipment-visualizer"]
             }];
         const cards = document.getElementById("cards"), dlg = document.getElementById("dlg"), dc = document.getElementById("dc");
         const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
