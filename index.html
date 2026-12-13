@@ -1086,7 +1086,7 @@
                 prob: "Policy PDFs are long and dense, and a confident wrong answer about coverage is costly.",
                 sol: "I built the full pipeline: page-level PDF parsing with PyMuPDF, chunking with page metadata, ChromaDB embeddings, top-k retrieval and a prompt-engineered LLM call, exposed through FastAPI ingestion and query endpoints. A retrieval-distance threshold makes it answer “not found” when the policy is silent.",
                 out: ["22 of 27 hand-labelled questions answered fully correctly", "6 of 7 unanswerable questions correctly refused", "Known failures documented: multi-page reasoning and table extraction"],
-                links: [{ l: "Live demo", u: "https://insurance-rag-23bce10528.streamlit.app/" }, { l: "GitHub", u: "https://github.com/Aditya-Raj52/insurance-rag" }]
+                links: [{ l: "Live demo", u: "https://insurance-rag-nwl4.onrender.com/" }, { l: "GitHub", u: "https://github.com/Aditya-Raj52/insurance-rag" }]
             },
             {
                 t: "LeaveDesk: HR leave management", r: "Full-stack developer", s: "A leave platform for employees, managers and HR, with an AI assistant that cites handbook clauses.", m: "Double-booked leave blocked at the database level", tags: ["React 19", "TypeScript", "FastAPI", "PostgreSQL", "JWT", "Docker"],
